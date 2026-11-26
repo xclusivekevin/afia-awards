@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Btn } from "@/components/ui";
 import Form from "@/components/Form";
 import Countdown from "@/components/Countdown";
@@ -99,6 +100,17 @@ export default function Home() {
               Free on YouTube · no sign-in
             </p>
           </div>
+
+          {/* While the awards Instagram is suspended (20 Nov 2026), major AFIA
+              news goes out here and on the Summit page (Kevin, 26 Nov 2026).
+              Delete this paragraph the day the account is back. */}
+          <p className="mt-6 max-w-2xl text-[14px] text-white/70">
+            AFIA news now lives here. Our awards Instagram is paused while we sort an account issue, and
+            the awards go ahead as planned. Every announcement goes up on this site first, then on the
+            African Food Summit page,{" "}
+            <a href="https://instagram.com/afrifoodsummit" className="ink-gold underline" target="_blank" rel="noopener noreferrer">@afrifoodsummit</a>.{" "}
+            <Link href="/news/afia-2026-nominees-announced" className="ink-gold underline">Read the nominees announcement</Link>.
+          </p>
         </div>
 
         <div className="wall-bleed" aria-hidden />

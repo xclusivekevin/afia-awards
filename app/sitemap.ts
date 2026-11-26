@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://awards.afrifoodnetwork.com/governance", lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: "https://awards.afrifoodnetwork.com/partners", lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: "https://awards.afrifoodnetwork.com/press", lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: "https://awards.afrifoodnetwork.com/news/afia-2026-nominees-announced", lastModified: new Date("2026-11-27"), changeFrequency: "monthly", priority: 0.8 },
     { url: "https://awards.afrifoodnetwork.com/contact", lastModified: now, changeFrequency: "monthly", priority: 0.7 },
   ];
 }

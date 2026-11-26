@@ -24,6 +24,18 @@ export default function Press() {
         image="/img/About-AFIA.png"
       />
 
+      {/* ── Latest release ──────────────────────────────────────────────── */}
+      <section id="latest-release" className="dark section relative overflow-hidden pb-0">
+        <div className="container relative z-[2]">
+          <h2 className="poster !text-[clamp(26px,3.2vw,44px)]">Latest release</h2>
+          <a href="/news/afia-2026-nominees-announced" className="cat-card reveal mt-8 block max-w-2xl">
+            <p className="display text-[12px] tracking-[0.12em] text-white/60">27 November 2026</p>
+            <h3 className="mt-2 text-[19px] leading-[1.25] text-white">AFIA 2026 nominees announced: the full list</h3>
+            <p className="mt-3 text-[14px] text-white/75">The nominees for the African Food Influencers Awards 2026, award by award, with the key facts for editors.</p>
+          </a>
+        </div>
+      </section>
+
       {/* ── The kit ─────────────────────────────────────────────────────── */}
       <section id="press-kit" className="dark section relative overflow-hidden">
         <Ankara side="left" />
